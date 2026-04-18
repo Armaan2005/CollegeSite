@@ -28,7 +28,7 @@ app.use(express.static(path.join(__dirname, "public")));
 const { connectDB } = require("./dbconnection");
 const router = require("./router");
 
-app.use("/api", router);
+app.use("/", router);
 
 const PORT = process.env.PORT || 7000;
 
